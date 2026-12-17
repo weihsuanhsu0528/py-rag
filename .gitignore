@@ -1,0 +1,31 @@
+# 環境變數與機密檔案
+.env
+
+# Python 暫時與編譯檔案
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE 相關
+.vscode/
+.idea/
+*.swp
+*.swo
